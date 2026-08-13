@@ -1,7 +1,7 @@
-# Primer PR Practica
+# Primer PR Práctica
 
-Este es un repositorio de practica para aprender el flujo de Pull Requests en GitHub.
+Este es un repositorio de práctica para aprender el flujo de Pull Requests en GitHub.
 
-## Que es este repo
+## Qué es este repo
 
-Aqui voy a practicar como crear ramas, hacer commits y abrir Pull Requests.
+Aquí voy a practicar cómo crear ramas, hacer commits y abrir Pull Requests.
